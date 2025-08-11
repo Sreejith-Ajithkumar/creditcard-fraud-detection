@@ -1,0 +1,12 @@
+# env
+.venv/
+__pycache__/
+
+# notebooks noise
+.ipynb_checkpoints/
+
+# raw data (don't commit)
+data/creditcard.csv
+data/*.zip
+data/*.parquet
+data/*.feather
